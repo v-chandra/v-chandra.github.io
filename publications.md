@@ -93,6 +93,9 @@ permalink: /publications/
 1. Neural Computers,
 **arXiv (2026)** [[PDF]](https://arxiv.org/pdf/2604.06425)
 
+1. MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents,
+**arXiv (2026)** [[PDF]](https://arxiv.org/pdf/2611.39870)
+
 1. An Introduction to Vision-Language Modeling,
 **arXiv (2024)**. [[PDF]](https://arxiv.org/pdf/2405.17247)
 
@@ -220,6 +223,9 @@ permalink: /publications/
 
 1. SteinDreamer: Variance Reduction for Text-to-3D Score Distillation via Stein Identity,
 **AISTATS (2025)**. [[PDF]](https://arxiv.org/pdf/2401.00604.pdf)
+
+1. AVTR: Adaptive Multimodal Reasoning with Visual Imagination,
+**arXiv (2026)** [[PDF]](https://arxiv.org/pdf/2611.24161)
 
 1. SqueezeSAM: User Friendly Mobile Interactive Segmentation,
 **arXiv (2023)**. [[PDF]](https://arxiv.org/pdf/2312.06736)
@@ -400,6 +406,12 @@ permalink: /publications/
 
 1. SongCraft: Unified Song Generation and Editing with Reconstructive Learning,
 **arXiv** [[PDF]](https://arxiv.org/pdf/2609.16315)
+
+1. MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents,
+**arXiv** [[PDF]](https://arxiv.org/pdf/2611.39870)
+
+1. AVTR: Adaptive Multimodal Reasoning with Visual Imagination,
+**arXiv** [[PDF]](https://arxiv.org/pdf/2611.24161)
 
 ---
 
